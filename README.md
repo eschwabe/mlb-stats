@@ -3,7 +3,7 @@
 Read the latest stats for an MLB game — boxscore, play-by-play, team stats,
 top performers — straight from MLB's public
 [Stats API](https://statsapi.mlb.com). No runtime dependencies: pure Python
-standard library (3.9+).
+standard library (3.10+).
 
 ```text
   New York Yankees @ Boston Red Sox
@@ -90,3 +90,7 @@ against canned Stats API payloads that mirror the real response shapes.
   innings). The derived-ERA fallback path treats it as a plain decimal; the
   API's own `era` field (used when present) is always correct.
 * `Suspended` games are treated as final for display purposes.
+
+## License
+
+[MIT](LICENSE)

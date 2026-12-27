@@ -1,6 +1,6 @@
 """mlb_stats — read the latest stats for an MLB game from MLB's public Stats API.
 
-Uses only the Python standard library (Python 3.9+).
+Uses only the Python standard library (Python 3.10+).
 
 Modules:
     api         — HTTP client for statsapi.mlb.com
